@@ -10,3 +10,5 @@ Base SqueezeNet for Cifar-10 code taken from here - https://gist.github.com/Mahe
 Model for SqueezeNet taken from here - https://download.pytorch.org/models/squeezenet1_1-b8a52dc0.pth
 
 Custom CNN made by me
+
+Each algorithm was run in PyCharm using Python. The required libraries are imported at the top of the code and simply need to be imported and installed as listed. 
